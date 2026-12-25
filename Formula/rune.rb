@@ -5,7 +5,7 @@
 class Rune < Formula
   desc "Native coding agent harness"
   homepage "https://rune.heyaadi.com"
-  version "0.1.18"
+  version "0.2.0"
   license "Apache-2.0"
 
   livecheck do
@@ -16,22 +16,22 @@ class Rune < Formula
   on_macos do
     on_arm do
       url "https://github.com/AadiXC0DE/Rune/releases/download/v#{version}/rune-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "2143fec2e2721fd8ae55e2a48db2b3b48c7b84e7df3dac18cdfff4983df67c27"
+      sha256 "7d72b052ce146ac411f389d6c90135751e60413227fdec992e677c47f474f61d"
     end
     on_intel do
       url "https://github.com/AadiXC0DE/Rune/releases/download/v#{version}/rune-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "100a8f6830b9e53a8c75afe2b01b7469db545da9add83614fe3985a72f5b214a"
+      sha256 "55769c80d423adcb89b59ca91af87a0d8d0c4179db63d1a12a32d5141257b4c0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/AadiXC0DE/Rune/releases/download/v#{version}/rune-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a1c5f3528ee4c89a1396a496f239628aa46d6b3d8a186be94970f7771d59a520"
+      sha256 "d150a1760a410095162a363d4820913b4aa28e096328c7f4c3ac8909438a7145"
     end
     on_intel do
       url "https://github.com/AadiXC0DE/Rune/releases/download/v#{version}/rune-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d51daedfb58b28a1b4560ebd3d8c48e8654f0386fd570bfd312638bee7a47c0e"
+      sha256 "44cab15436cea74cd880ddc3c48416f6fc7dd09e2a6445a710256a849c427f23"
     end
   end
 
@@ -40,7 +40,7 @@ class Rune < Formula
   end
 
   def caveats
-    "Run rune connect to choose a provider."
+    "Run rune in a project; the first time it lets you choose a model provider."
   end
 
   test do
