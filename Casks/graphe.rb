@@ -1,9 +1,9 @@
 cask "graphe" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.1"
-  sha256 arm:   "8d28a287872a746f2486de54479018e8903846f0dfa35f81956f9fbe43e0b12b",
-         intel: "483e6f01154048686a31c66a536cdd387748836619c6b275d5d6c76b89df2edc"
+  version "2.0.2"
+  sha256 arm:   "0715a0509e1e262b6a7cf3bb2daa824a2103d35e1f491182238b7a86a1cab342",
+         intel: "8bc5057a395809d57de8d83bf9fe0d729b91efe2b22177264e735e2feff930b6"
 
   # The zip is the smaller download, and Homebrew has nothing to mount.
   url "https://github.com/AadiXC0DE/graphe/releases/download/v#{version}/Graphe-#{version}-#{arch}.zip",
